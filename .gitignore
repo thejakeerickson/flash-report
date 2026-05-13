@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+
+# Editor
+.vscode/
+.idea/
+.DS_Store
+
+# Local data (replace sample_data.json with your own. Don't commit it if it has real numbers.)
+src/*_local.json
+src/*_private.json
+
+# Build artifacts
+examples/*.html

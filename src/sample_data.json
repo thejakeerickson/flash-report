@@ -1,0 +1,114 @@
+{
+  "_comment": "Replace this file with your own data. Either generate it from your POS/system API, paste it manually, or wire it up with Claude Code. The structure is fixed; the values change.",
+  "company_name": "Northside Co.",
+  "subtitle": "3-location daily snapshot",
+  "date_iso": "2026-05-11",
+
+  "hero": {
+    "eyebrow": "Total Net Sales",
+    "value_yesterday": 12480.50,
+    "submeta": "342 tickets · $36.49 average ticket",
+    "value_same_dow_last_year": 11205.00,
+    "ly_label": "Sun 5/12/25"
+  },
+
+  "segments_label": "By Location",
+  "segments": [
+    { "name": "Downtown",   "value": 7820.00, "meta_a": "212 tickets", "meta_b": "32.4% labor" },
+    { "name": "Westside",   "value": 3140.50, "meta_a": "98 tickets",  "meta_b": "35.1% labor" },
+    { "name": "Trailer",    "value": 1520.00, "meta_a": "32 tickets",  "meta_b": "" }
+  ],
+
+  "mtd": {
+    "label": "Net sales",
+    "value": 124300.00,
+    "value_same_days_last_year": 111380.00
+  },
+
+  "projection": {
+    "last_mo_total": 365400.00,
+    "ly_full_mo_total": 351200.00
+  },
+
+  "variance_indicators": [
+    {
+      "label": "Discount Activity",
+      "mtd_value_pct": 4.8,
+      "target_text": "target <8%",
+      "yesterday_value_pct": 6.1,
+      "yellow_at": 8,
+      "red_at": 12
+    },
+    {
+      "label": "Void Rate",
+      "mtd_value_pct": 3.2,
+      "target_text": "target <2%",
+      "yesterday_value_pct": 2.1,
+      "yellow_at": 2,
+      "red_at": 4
+    },
+    {
+      "label": "Sales Adjustments",
+      "mtd_value_pct": 11.4,
+      "target_text": "target <10%",
+      "yesterday_value_pct": 13.2,
+      "yellow_at": 10,
+      "red_at": 15
+    },
+    {
+      "label": "Labor Cost",
+      "mtd_value_pct": 33.1,
+      "target_text": "target 30-35%",
+      "yesterday_value_pct": 32.4,
+      "yellow_at": 34,
+      "red_at": 38
+    },
+    {
+      "label": "Trailer Days Active",
+      "mtd_value_text": "6 of 12",
+      "target_text": "target 12/mo",
+      "yesterday_value_text": "rolling 30: 14",
+      "fixed_severity": "yellow"
+    }
+  ],
+
+  "page_2": {
+    "title": "Downtown Detail & Trend",
+    "composition": {
+      "title": "Downtown Detail",
+      "blocks": [
+        {
+          "label": "Channel mix",
+          "rows": [
+            { "key": "Dine-In",  "val": "$14,820 (27%)" },
+            { "key": "Pick-Up",  "val": "$23,975 (44%)" },
+            { "key": "Delivery", "val": "$15,725 (29%)" }
+          ]
+        },
+        {
+          "label": "Labor breakdown",
+          "rows": [
+            { "key": "FOH",         "val": "$4,290 (34%)" },
+            { "key": "BOH",         "val": "$6,540 (52%)" },
+            { "key": "Manager",     "val": "$1,720 (14%)" },
+            { "key": "Total labor", "val": "$12,550", "total": true }
+          ]
+        }
+      ]
+    },
+    "last_7": {
+      "label": "Total Net Sales",
+      "days": [
+        { "label": "Mon 5/5", "value": 9420.00 },
+        { "label": "Tue 5/6", "value": 10110.00 },
+        { "label": "Wed 5/7", "value": 11340.00 },
+        { "label": "Thu 5/8", "value": 12895.00 },
+        { "label": "Fri 5/9", "value": 14260.00 },
+        { "label": "Sat 5/10", "value": 15890.00 },
+        { "label": "Sun 5/11", "value": 12480.50 }
+      ]
+    }
+  },
+
+  "footer_text": "Built with Flash Report by Margin Theory · margintheory.co/flash"
+}
